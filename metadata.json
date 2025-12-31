@@ -1,0 +1,5 @@
+{
+  "name": "SajuMatchWeb",
+  "description": "A mobile-first Saju (Fortune) and Match (Compatibility) application offering readable, structured interpretations powered by AI.",
+  "requestFramePermissions": []
+}

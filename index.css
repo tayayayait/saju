@@ -1,0 +1,81 @@
+﻿:root {
+  /* Core colors */
+  --color-bg: #ffffff;
+  --color-surface: #f7f8fa;
+  --color-border: #e6e8ec;
+  --color-text-primary: #111318;
+  --color-text-secondary: #4b5563;
+  --color-text-tertiary: #9ca3af;
+
+  /* Brand */
+  --color-brand-primary: #f6c445;
+  --color-brand-hover: #efb72a;
+  --color-brand-pressed: #d9a316;
+  --color-on-brand-primary: #111318;
+
+  /* Semantic */
+  --color-success: #16a34a;
+  --color-warning: #f59e0b;
+  --color-error: #dc2626;
+  --color-info: #2563eb;
+
+  /* Focus */
+  --focus-ring-color: #2563eb;
+  --focus-ring-width: 2px;
+
+  /* Typography */
+  --font-sans: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont,
+    system-ui, Roboto, "Helvetica Neue", "Segoe UI", "Apple SD Gothic Neo",
+    "Noto Sans KR", "Malgun Gothic", "Apple Color Emoji", "Segoe UI Emoji",
+    "Segoe UI Symbol", sans-serif;
+
+  --font-h1-size: 24px;
+  --font-h1-line: 32px;
+  --font-h2-size: 18px;
+  --font-h2-line: 26px;
+  --font-h3-size: 16px;
+  --font-h3-line: 24px;
+  --font-body-size: 15px;
+  --font-body-line: 24px;
+  --font-small-size: 13px;
+  --font-small-line: 20px;
+  --font-caption-size: 12px;
+  --font-caption-line: 18px;
+
+  /* Spacing */
+  --space-4: 4px;
+  --space-8: 8px;
+  --space-12: 12px;
+  --space-16: 16px;
+  --space-20: 20px;
+  --space-24: 24px;
+  --space-32: 32px;
+
+  /* Radius */
+  --radius-s: 10px;
+  --radius-m: 14px;
+  --radius-l: 18px;
+  --radius-btn: 12px;
+
+  /* Shadows */
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.06);
+  --shadow-modal: 0 10px 30px rgba(0, 0, 0, 0.18);
+
+  /* Containers */
+  --container-input: 520px;
+  --container-result: 640px;
+  --container-app: 960px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background-color: var(--color-surface);
+  color: var(--color-text-primary);
+}
